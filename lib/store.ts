@@ -196,6 +196,43 @@ export function withDb<T>(fn: (db: DB) => T | Promise<T>): Promise<T> {
   return process.env.DATABASE_URL ? withPg(fn) : withFile(fn);
 }
 
+/** Jalur cepat pembayaran: hanya 2 kali bolak-balik ke database (sebelumnya sekitar 5).
+ *  Hold dibaca, lalu hold dihapus dan booking disimpan dalam SATU perintah atomik, jadi satu hold tidak bisa dipakai dua kali. */
+export async function bookFromHold(
+  holdId: string,
+  info: { name: string; phone: string; method: string },
+  priceOf: (seat: string) => number,
+): Promise<Booking | null> {
+  if (!process.env.DATABASE_URL) {
+    return withFile((db) => {
+      const hold = db.holds.find((h) => h.id === holdId);
+      if (!hold) return null;
+      const booking: Booking = {
+        code: newBookingCode(), showId: hold.showId, seats: hold.seats, ...info,
+        total: hold.seats.reduce((t, s) => t + priceOf(s), 0), createdAt: Date.now(),
+      };
+      db.bookings.push(booking);
+      db.holds = db.holds.filter((h) => h.id !== holdId);
+      return booking;
+    });
+  }
+  const sql = getSql();
+  await ensureSchema(sql);
+  const now = Date.now();
+  const [h] = await sql`select show_id, seats from holds where id = ${holdId} and expires_at > ${now}`;
+  if (!h) return null;
+  const seats = h.seats as string[];
+  const total = seats.reduce((t, s) => t + priceOf(s), 0);
+  const code = newBookingCode();
+  const rows = await sql`
+    with h as (delete from holds where id = ${holdId} and expires_at > ${now} returning show_id, seats)
+    insert into bookings (code, show_id, seats, name, phone, method, total, created_at)
+    select ${code}::text, show_id, seats, ${info.name}::text, ${info.phone}::text, ${info.method}::text, ${total}::int, ${now}::bigint from h
+    returning code`;
+  if (!rows.length) return null; // hold keburu dipakai/habis
+  return { code, showId: h.show_id as string, seats, ...info, total, createdAt: now };
+}
+
 export const newHoldId = () => randomUUID();
 
 const ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // tanpa O/0/I/1

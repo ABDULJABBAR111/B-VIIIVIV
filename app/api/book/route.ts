@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { PAYMENT_METHODS } from '@/lib/data';
 import { priceOf } from '@/lib/layout';
-import { newBookingCode, withDb } from '@/lib/store';
+import { bookFromHold } from '@/lib/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -22,23 +22,7 @@ export async function POST(req: Request) {
   if (!PAYMENT_METHODS.includes(method))
     return NextResponse.json({ error: 'Metode pembayaran tidak valid' }, { status: 400 });
 
-  const result = await withDb((db) => {
-    const hold = db.holds.find((h) => h.id === holdId);
-    if (!hold) return null;
-    const booking = {
-      code: newBookingCode(),
-      showId: hold.showId,
-      seats: hold.seats,
-      name,
-      phone,
-      method,
-      total: hold.seats.reduce((t, s) => t + priceOf(s), 0),
-      createdAt: Date.now(),
-    };
-    db.bookings.push(booking);
-    db.holds = db.holds.filter((h) => h.id !== holdId);
-    return booking;
-  });
+  const result = await bookFromHold(holdId, { name, phone, method }, priceOf);
 
   if (!result)
     return NextResponse.json({ error: 'Waktu pemesanan habis, kursi sudah dilepas' }, { status: 410 });

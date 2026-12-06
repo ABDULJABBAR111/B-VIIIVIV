@@ -108,14 +108,14 @@ export default function Checkout({ holdId }: { holdId: string }) {
       }
       sessionStorage.removeItem(`hold:${hold.showId}`);
       // tautkan tiket ke akun supaya muncul di "Tiket saya" (kalau gagal, tiket tetap jadi)
-      await fetch('/api/account/claim', {
+      fetch('/api/account/claim', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ code: d.code }),
-        signal: AbortSignal.timeout(5000),
+        keepalive: true, // tetap jalan di latar belakang walau halaman sudah pindah, tidak perlu ditunggu
       }).catch(() => {});
       setState('done'); // layar sukses sebentar, lalu pindah ke tiket
-      await wait(1400);
+      await wait(900);
       router.replace(`/ticket/${d.code}`);
     } catch (e) {
       const slow = (e as Error)?.name === 'TimeoutError' || (e as Error)?.name === 'AbortError';
