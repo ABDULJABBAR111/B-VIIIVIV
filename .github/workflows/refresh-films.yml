@@ -1,0 +1,14 @@
+# Memperbarui daftar film otomatis: memicu deploy ulang di Vercel (yang menjalankan sinkron TMDB saat build).
+# Pasang: Vercel > Project > Settings > Git > Deploy Hooks > buat hook, lalu simpan URL-nya di GitHub
+# (Settings > Secrets and variables > Actions > New secret) dengan nama VERCEL_DEPLOY_HOOK.
+name: Perbarui daftar film
+on:
+  schedule:
+    - cron: '0 20 * * *' # 20:00 UTC = 03:00 WIB, tiap hari
+  workflow_dispatch: {}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Picu deploy ulang
+        run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"

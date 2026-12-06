@@ -1,0 +1,1029 @@
+{
+  "syncedAt": "2026-12-06T01:48:13.840Z",
+  "window": "2026-12",
+  "source": "tmdb",
+  "region": "ID",
+  "nowPlaying": [
+    {
+      "id": "avengers-doomsday",
+      "tmdbId": 1003596,
+      "title": "Avengers: Doomsday",
+      "titleLines": [
+        "Avengers:",
+        "Doomsday"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 165,
+      "rating": "13+",
+      "synopsis": "Tiga semesta bertabrakan. Para pahlawan favorit kini berada di ambang kehancuran, bersiap menghadapi ancaman terbesar yang belum pernah ada dalam sejarah mereka.",
+      "studio": "Studio 2",
+      "times": [
+        "10:15",
+        "13:25",
+        "16:35",
+        "19:45"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg|/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-12-16",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "tmdbId": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "titleLines": [
+        "The Hunger Games:",
+        "Sunrise on the Reaping"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 159,
+      "rating": "13+",
+      "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "studio": "Studio 6",
+      "times": [
+        "10:15",
+        "13:20",
+        "16:25",
+        "19:30"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/5ffVOGY3x3Sn3jovzvycJeizpks.jpg|/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-18",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "dune-bagian-tiga",
+      "tmdbId": 1170608,
+      "title": "Dune: Bagian Tiga",
+      "titleLines": [
+        "Dune:",
+        "Bagian Tiga"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 150,
+      "rating": "13+",
+      "synopsis": "Bagian ketiga dan terakhir dari trilogi Dune karya Villeneuve. Berdasarkan novel Dune Messiah karya Frank Herbert.",
+      "studio": "Studio 5",
+      "times": [
+        "10:00",
+        "12:55",
+        "15:50",
+        "18:45"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg|/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-12-16",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "violent-night-2",
+      "tmdbId": 1078446,
+      "title": "Violent Night 2",
+      "titleLines": [
+        "Violent Night",
+        "2"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 110,
+      "rating": "17+",
+      "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "studio": "Studio 9",
+      "times": [
+        "10:00",
+        "12:15",
+        "14:30",
+        "16:45",
+        "19:00",
+        "21:15"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg|/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-12-02",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "focker-in-law",
+      "tmdbId": 1400336,
+      "title": "Focker In-Law",
+      "titleLines": [
+        "Focker In-Law"
+      ],
+      "genre": "Komedi",
+      "year": 2026,
+      "duration": 105,
+      "rating": "13+",
+      "synopsis": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "studio": "Studio 1",
+      "times": [
+        "10:00",
+        "12:10",
+        "14:20",
+        "16:30",
+        "18:40",
+        "20:50"
+      ],
+      "art": "sun",
+      "poster": "tmdb:/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg|/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "tint": "#a4803c",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-27",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "film-656908",
+      "tmdbId": 656908,
+      "title": "रामायणम्",
+      "titleLines": [
+        "रामायणम्"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 193,
+      "rating": "13+",
+      "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "studio": "Studio 3",
+      "times": [
+        "10:30",
+        "14:10",
+        "17:50"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/dPrtk4iNf6T5w8fWfg4uxDDbJSW.jpg|/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-06",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "ebenezer",
+      "tmdbId": 1567605,
+      "title": "Ebenezer",
+      "titleLines": [
+        "Ebenezer"
+      ],
+      "genre": "Fantasi",
+      "year": 2026,
+      "duration": 115,
+      "rating": "13+",
+      "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "studio": "Studio 10",
+      "times": [
+        "10:15",
+        "12:35",
+        "14:55",
+        "17:15",
+        "19:35"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg|/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "tint": "#5a3a8a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-13",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "wicker",
+      "tmdbId": 1195803,
+      "title": "Wicker",
+      "titleLines": [
+        "Wicker"
+      ],
+      "genre": "Fantasi",
+      "year": 2026,
+      "duration": 105,
+      "rating": "17+",
+      "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "studio": "Studio 1",
+      "times": [
+        "10:00",
+        "12:10",
+        "14:20",
+        "16:30",
+        "18:40",
+        "20:50"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg|/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "tint": "#5a3a8a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-12-02",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "0-0",
+      "tmdbId": 1381071,
+      "title": "ゴジラ-0.0",
+      "titleLines": [
+        "ゴジラ-0.0"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 135,
+      "rating": "13+",
+      "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "studio": "Studio 11",
+      "times": [
+        "10:30",
+        "13:10",
+        "15:50",
+        "18:30"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/jAnvCNteeMqvgG3moyBF20fIdn1.jpg|/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-04",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "how-to-rob-a-bank",
+      "tmdbId": 1437511,
+      "title": "How to Rob a Bank",
+      "titleLines": [
+        "How to Rob",
+        "a Bank"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 122,
+      "rating": "17+",
+      "synopsis": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "studio": "Studio 3",
+      "times": [
+        "10:30",
+        "13:00",
+        "15:30",
+        "18:00",
+        "20:30"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg|/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-20",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "the-angry-birds-movie-3",
+      "tmdbId": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "titleLines": [
+        "The Angry Birds",
+        "Movie 3"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 96,
+      "rating": "SU",
+      "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "studio": "Studio 9",
+      "times": [
+        "10:00",
+        "12:05",
+        "14:10",
+        "16:15",
+        "18:20",
+        "20:25"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/xyml31x5gu23tOMIFJ43XO4aTD6.jpg|/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-12-23",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "fjord",
+      "tmdbId": 1401459,
+      "title": "Fjord",
+      "titleLines": [
+        "Fjord"
+      ],
+      "genre": "Drama",
+      "year": 2026,
+      "duration": 147,
+      "rating": "17+",
+      "synopsis": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+      "studio": "Studio 5",
+      "times": [
+        "10:00",
+        "12:55",
+        "15:50",
+        "18:45"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg|/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+      "tint": "#4a5a6a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-25",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "3726-mdpl",
+      "tmdbId": 1732866,
+      "title": "3726 MDPL",
+      "titleLines": [
+        "3726 MDPL"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 94,
+      "rating": "13+",
+      "synopsis": "For four years, Rangga only dared to greet Andini through a phone screen. Mount Rinjani and its 3,726-meter peak become witnesses to his courage as he finally confesses the sincerity of his feelings. Andini welcomes his love, but behind her smile, doubt lingers. Bintang, the ex-boyfriend who once caused her deepest heartbreak, returns with regret, a changed attitude, and a declaration of love that is just as sincere. Along a climbing trail that tests both body and mind, Andini faces the biggest question of her life: move forward with someone new, or turn back to resolve the unfinished memories of the past?",
+      "studio": "Studio 8",
+      "times": [
+        "10:45",
+        "12:45",
+        "14:45",
+        "16:45",
+        "18:45",
+        "20:45"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/jIreaa4RpdfLvABR1yjLN5nCD6m.jpg|/5Hi7bdFmHpUzBoE652Eq1URs7ht.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-12-03",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "film-1480276",
+      "tmdbId": 1480276,
+      "title": "คุณยายวรนาฏ",
+      "titleLines": [
+        "คุณยายวรนาฏ"
+      ],
+      "genre": "Horor",
+      "year": 2026,
+      "duration": 128,
+      "rating": "13+",
+      "synopsis": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+      "studio": "Studio 7",
+      "times": [
+        "10:30",
+        "13:05",
+        "15:40",
+        "18:15",
+        "20:50"
+      ],
+      "art": "window",
+      "poster": "tmdb:/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg|/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+      "tint": "#5a1f2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-25",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "josephine",
+      "tmdbId": 1299329,
+      "title": "Josephine",
+      "titleLines": [
+        "Josephine"
+      ],
+      "genre": "Drama",
+      "year": 2026,
+      "duration": 120,
+      "rating": "17+",
+      "synopsis": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
+      "studio": "Studio 9",
+      "times": [
+        "10:00",
+        "12:25",
+        "14:50",
+        "17:15",
+        "19:40"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg|/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "tint": "#4a5a6a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-12-09",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "film-1591675",
+      "tmdbId": 1591675,
+      "title": "ルックバック",
+      "titleLines": [
+        "ルックバック"
+      ],
+      "genre": "Drama",
+      "year": 2026,
+      "duration": 100,
+      "rating": "13+",
+      "synopsis": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "studio": "Studio 5",
+      "times": [
+        "10:00",
+        "12:05",
+        "14:10",
+        "16:15",
+        "18:20",
+        "20:25"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg|/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
+      "tint": "#4a5a6a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-18",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "film-1590933",
+      "tmdbId": 1590933,
+      "title": "汝、星のごとく",
+      "titleLines": [
+        "汝、星のごとく"
+      ],
+      "genre": "Drama",
+      "year": 2026,
+      "duration": 135,
+      "rating": "13+",
+      "synopsis": "Kai Aono is a high school student. He transfers to a scenic island in the Seto Inland Sea from Kyoto. There, he meets high school student Akimi Inoue, who was born on the island and lives with her mother. They fall in love with each other, but they are forced to make a choice due to their own fates.",
+      "studio": "Studio 7",
+      "times": [
+        "10:30",
+        "13:10",
+        "15:50",
+        "18:30"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/nRoVOvMPOEM9GuHu5FKGigbXzVT.jpg|/fGwgblkNDNAnwrHckFkWSkJNR4W.jpg",
+      "tint": "#4a5a6a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-27",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "film-1623376",
+      "tmdbId": 1623376,
+      "title": "ブルーロック",
+      "titleLines": [
+        "ブルーロック"
+      ],
+      "genre": "Aksi",
+      "year": 2026,
+      "duration": 128,
+      "rating": "13+",
+      "synopsis": "After years of defeat, Japan's Football Union gathers 300 high school players in a ruthless training program to find the world's greatest striker, where failure means permanent exclusion from the national team.",
+      "studio": "Studio 7",
+      "times": [
+        "10:30",
+        "13:05",
+        "15:40",
+        "18:15",
+        "20:50"
+      ],
+      "art": "iron",
+      "poster": "tmdb:/8EOuBxH8cqkVFdblOOduNsC0TuU.jpg|/znXyQgqITDm8fJxcvmlRpKlw49T.jpg",
+      "tint": "#7a3a2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-20",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "pulang-kampung",
+      "tmdbId": 1590752,
+      "title": "Pulang Kampung",
+      "titleLines": [
+        "Pulang Kampung"
+      ],
+      "genre": "Komedi",
+      "year": 2026,
+      "duration": 114,
+      "rating": "SU",
+      "synopsis": "Dalam rangka menjadi Caleg sesuai perintah ayahnya, Daniel, pemuda Batak kelahiran Jakarta, terpaksa pulang kampung untuk belajar budaya Batak ditemani Uli, sepupunya yang tinggal di Danau Toba. Masalah muncul ketika Daniel ternyata bukan cuma jatuh cinta pada budaya Batak, tapi juga pada Uli.",
+      "studio": "Studio 1",
+      "times": [
+        "10:00",
+        "12:20",
+        "14:40",
+        "17:00",
+        "19:20"
+      ],
+      "art": "sun",
+      "poster": "tmdb:/wsipU0tvTmrSTsBh7pe6r8pk58z.jpg|/oFveDXH0Tij974QoendcbMnZlIU.jpg",
+      "tint": "#a4803c",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-26",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "hamka-awal-mula-vol-3",
+      "tmdbId": 1103760,
+      "title": "Hamka: Awal Mula Vol. 3",
+      "titleLines": [
+        "Hamka:",
+        "Awal Mula Vol. 3"
+      ],
+      "genre": "Drama",
+      "year": 2026,
+      "duration": 116,
+      "rating": "SU",
+      "synopsis": "Set against the backdrop of West Sumatra, a passionate young rebel clashes with his strict scholar father, prompting a self-funded pilgrimage to Mecca where he discovers his destiny to reform Indonesian Islam and finds the love of his life.",
+      "studio": "Studio 2",
+      "times": [
+        "10:15",
+        "12:40",
+        "15:05",
+        "17:30",
+        "19:55"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/qj8Z3NALhDKQFvLIuawOFbb9YGs.jpg|/xxcARyeROB3r4W79Nd9ODicEZoD.jpg",
+      "tint": "#4a5a6a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-19",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "gjls-berapi-api",
+      "tmdbId": 1618188,
+      "title": "GJLS: Berapi-Api",
+      "titleLines": [
+        "GJLS:",
+        "Berapi-Api"
+      ],
+      "genre": "Komedi",
+      "year": 2026,
+      "duration": 108,
+      "rating": "17+",
+      "synopsis": "Three best friends are obsessed with becoming firefighters so they can look heroic by putting out fires. However, after failing during their training with the legendary Algojo Api squad, the three find themselves stuck doing seemingly “trivial” assignments. When they attempt to take a shortcut to join the firefighting team as soon as possible, they instead find themselves caught up in a dangerous mission to rescue children from a criminal syndicate.",
+      "studio": "Studio 11",
+      "times": [
+        "10:30",
+        "12:45",
+        "15:00",
+        "17:15",
+        "19:30"
+      ],
+      "art": "sun",
+      "poster": "tmdb:/5UmjjDLFpLnhIKDxqeH9KMY7cT6.jpg|/fT4wkJn6Wtxq6UmIfaHC0hkk76t.jpg",
+      "tint": "#a4803c",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-05",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "people-pleaser-si-paling-gak-enakan",
+      "tmdbId": 1679486,
+      "title": "People Pleaser: Si Paling Gak Enakan",
+      "titleLines": [
+        "People Pleaser:",
+        "Si Paling Gak Enakan"
+      ],
+      "genre": "Komedi",
+      "year": 2026,
+      "duration": 107,
+      "rating": "13+",
+      "synopsis": "Karina is a young woman who always puts others first and finds it difficult to say \"no.\" This habit leaves her exhausted and causes her to sacrifice her own dreams.",
+      "studio": "Studio 10",
+      "times": [
+        "10:15",
+        "12:30",
+        "14:45",
+        "17:00",
+        "19:15"
+      ],
+      "art": "sun",
+      "poster": "tmdb:/j2oxt48zdUPbJdnoiCTCOURIj22.jpg|/3h44QTvgxypvyBuO38cfGvZDgpG.jpg",
+      "tint": "#a4803c",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-19",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "seporsi-mie-ayam-sebelum-mati",
+      "tmdbId": 1551036,
+      "title": "Seporsi Mie Ayam Sebelum Mati",
+      "titleLines": [
+        "Seporsi Mie Ayam",
+        "Sebelum Mati"
+      ],
+      "genre": "Drama",
+      "year": 2026,
+      "duration": 125,
+      "rating": "17+",
+      "synopsis": "If today were your last day, what one small thing would you really want to do?  For Ale, the answer is simple: enjoy a bowl of his favorite chicken noodles before he truly gives up on life. But when his regular food cart is closed, that situation leads him into a series of unexpected encounters.",
+      "studio": "Studio 6",
+      "times": [
+        "10:15",
+        "12:45",
+        "15:15",
+        "17:45",
+        "20:15"
+      ],
+      "art": "dusk",
+      "poster": "tmdb:/wqfi1Cicqj1Y6sDxQYSaRihw6IJ.jpg|/rQD4rMpygqw3z9ZJMSkz6h6tSJ4.jpg",
+      "tint": "#4a5a6a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-12",
+      "lastSeen": "2026-12-06"
+    },
+    {
+      "id": "film-1545057",
+      "tmdbId": 1545057,
+      "title": "최종면접",
+      "titleLines": [
+        "최종면접"
+      ],
+      "genre": "Horor",
+      "year": 2026,
+      "duration": 108,
+      "rating": "13+",
+      "synopsis": "Six college students meet at the final interview of a global IT company. Growing closer as they prepare for the group discussion, they dare to dream that all six might make it — until the day before the interview, when the company announces its verdict: only one will be hired. On the day of the interview, mysterious envelopes arrive, each containing one of their secrets — and suspicion begins to take hold. Who among the six is the liar?",
+      "studio": "Studio 6",
+      "times": [
+        "10:15",
+        "12:30",
+        "14:45",
+        "17:00",
+        "19:15"
+      ],
+      "art": "window",
+      "poster": "tmdb:/wImwvRmbR28hPNDmaj5W7zvxk0T.jpg|/zAaCSWZCs9IgEn7GiUkDuEtYQKf.jpg",
+      "tint": "#5a1f2a",
+      "focus": "50% 30%",
+      "releaseDate": "2026-11-06",
+      "lastSeen": "2026-12-06"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "ben-dan-memori-akhir-musim-panas",
+      "tmdbId": 1811931,
+      "title": "Ben dan Memori Akhir Musim Panas",
+      "genre": "Drama",
+      "releaseDate": "2027-01-01",
+      "synopsis": "Menjelang keberangkatannya ke luar negeri, Ben, seorang remaja laki-laki berusia 14 tahun, menemukan walkman milik Erik, sahabat lamanya yang sudah lama tidak ia temui. Walkman tersebut memicu kenangan dalam bentuk rekaman suara tentang kedekatan mereka, yang kemudian membawanya pada memori memilukan saat hilangnya sang sahabat secara tiba-tiba",
+      "poster": "tmdb:/s8BlVIRm9SrUl7wXZ31fKuO0fS4.jpg|/3Te5JgmBXm9MS8Uu21z0imheR4T.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "13+",
+      "studio": "Studio 5",
+      "times": [
+        "10:00",
+        "12:15",
+        "14:30",
+        "16:45",
+        "19:00",
+        "21:15"
+      ]
+    },
+    {
+      "id": "gak-masuk-akal",
+      "tmdbId": 1770196,
+      "title": "Gak Masuk Akal",
+      "genre": "Komedi",
+      "releaseDate": "2027-01-07",
+      "synopsis": "Three young men are trying to find work. However, because it’s so hard to make a living, they’ve taken an unusual path by opening a shamanic practice. Amid these mind-boggling economic conditions, there are still things that make life even more… absurd.",
+      "poster": "tmdb:/fNvpvRV3y3kMxvSM3gmIdFunT3Q.jpg|/sEem3E9MWkeptaxHvd9rDVKkA8W.jpg",
+      "tint": "#a4803c",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "13+",
+      "studio": "Studio 3",
+      "times": [
+        "10:30",
+        "12:45",
+        "15:00",
+        "17:15",
+        "19:30"
+      ]
+    },
+    {
+      "id": "ibra-menembus-langit",
+      "tmdbId": 1800134,
+      "title": "Ibra Menembus Langit",
+      "genre": "Animasi",
+      "releaseDate": "2027-01-07",
+      "synopsis": "Before entering the Islamic boarding school, Ibra's teenage life changes drastically after a traumatic event hits his family. Trapped in a vortex of anger and deep loss, Ibra must endure a heavy emotional journey to make peace with destiny. Supported by his family and friends, Ibra struggles to heal his inner wounds and rediscover his purpose in life.",
+      "poster": "tmdb:/jyFeC5t1H12UCdflmCEYf3BfGug.jpg",
+      "tint": "#2a6f9a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "13+",
+      "studio": "Studio 1",
+      "times": [
+        "10:00",
+        "12:15",
+        "14:30",
+        "16:45",
+        "19:00",
+        "21:15"
+      ]
+    },
+    {
+      "id": "the-debut",
+      "tmdbId": 1391239,
+      "title": "The Debut",
+      "genre": "Drama",
+      "releaseDate": "2027-01-13",
+      "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "poster": "tmdb:/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg|/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 105,
+      "rating": "17+",
+      "studio": "Studio 4",
+      "times": [
+        "10:45",
+        "12:55",
+        "15:05",
+        "17:15",
+        "19:25"
+      ]
+    },
+    {
+      "id": "zona-merah",
+      "tmdbId": 1627840,
+      "title": "Zona Merah",
+      "genre": "Aksi",
+      "releaseDate": "2027-01-14",
+      "synopsis": "Virus merebak di kota Rimbalaya. Orang-orang terjangkit, dan jadi mayit. Maya (Aghny Haque) adalah penyintas yang bertahan hidup bersama adik dan orang-orang terdekatnya di kamp pengungsian. Namun, wabah mayit pun mengacau kamp tersebut. Mereka harus kabur dan mempertahankan nyawa, baik dari serangan mayit maupun orang-orang yang mencurigai mereka juga sudah terinfeksi.  Kemelut politik yang memanas, dan disinformasi yang disebar untuk menenangkan masyarakat juga semakin memperkeruh suasana. Akankah Maya dan kelompoknya mendapat pertolongan untuk segera keluar dari zona merah?",
+      "poster": "tmdb:/eQ9Or3QKzUx9t7fwKjESSDfWIMG.jpg|/Aau0VL8zDd4VjEND42gJRrcQvui.jpg",
+      "tint": "#7a3a2a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "13+",
+      "studio": "Studio 4",
+      "times": [
+        "10:45",
+        "13:00",
+        "15:15",
+        "17:30",
+        "19:45"
+      ]
+    },
+    {
+      "id": "23-detik",
+      "tmdbId": 1632177,
+      "title": "23 Detik",
+      "genre": "Aksi",
+      "releaseDate": "2027-01-14",
+      "synopsis": "Wishnu (Pangeran Lantang) sudah lama membujuk ibunya Mia (Jenny Zhang), agar merestui pilihan hidupnya menjadi petarung pro. Mia sendiri masih trauma kehilangan suami dan putra sulungnya dalam bencana Tsunami di pantai Phuket, Thailand. Karir tarung Wishnu bersilang jalan dengan petarung asal Thailand, Somchit (Achilleur Ralli). Somchit berambisi menjadi juara dunia Mixed Martial Arts (MMA) karena ingin membalas budi ayah angkatnya. Di luar dugaan, memori traumatik masa kecil Somchit bangkit kembali di ring pertarungan.",
+      "poster": "tmdb:/ciMiH9y3anv8CUiZhbPHIyth6Mm.jpg",
+      "tint": "#7a3a2a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 94,
+      "rating": "13+",
+      "studio": "Studio 11",
+      "times": [
+        "10:30",
+        "12:30",
+        "14:30",
+        "16:30",
+        "18:30",
+        "20:30"
+      ]
+    },
+    {
+      "id": "banyak-anak-banyak-rejeki",
+      "tmdbId": 1604413,
+      "title": "Banyak Anak Banyak Rejeki",
+      "genre": "Drama",
+      "releaseDate": "2027-01-14",
+      "synopsis": "Gravedigger Babe Rojali lives in poverty with his wife Siti Juleha and their three children. During a heavy rain, as he was busy bailing out water from his leaky house, a neighborhood watchman arrived and asked him to dig a grave that night, at the request of the neighborhood head. Reluctantly, he set out, accompanied by his younger brother Abdul. While digging the grave, Babe Rojali prayed and asked God to make him rich. That prayer seemed to be answered because he later found a lump of gold in the ground of the grave he had dug. From that moment on, Babe Rojali’s life changed completely.",
+      "poster": "tmdb:/paaHFAsoeEOlK0KvQuqQW7LkvM.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 111,
+      "rating": "13+",
+      "studio": "Studio 6",
+      "times": [
+        "10:15",
+        "12:35",
+        "14:55",
+        "17:15",
+        "19:35"
+      ]
+    },
+    {
+      "id": "you-can-see-everything",
+      "tmdbId": 1765072,
+      "title": "You Can See Everything",
+      "genre": "Drama",
+      "releaseDate": "2027-01-20",
+      "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "poster": "tmdb:/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg|/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 175,
+      "rating": "17+",
+      "studio": "Studio 2",
+      "times": [
+        "10:15",
+        "13:35",
+        "16:55",
+        "20:15"
+      ]
+    },
+    {
+      "id": "harga-teman",
+      "tmdbId": 1675781,
+      "title": "Harga Teman",
+      "genre": "Komedi",
+      "releaseDate": "2027-01-21",
+      "synopsis": "After getting fired, Uji, a graphic designer, teams up with her three closest friends to start a creative agency. Amid client demands, family expectations, and friendship dilemmas, she hopes this could be a new beginning. But deeper she goes, the more she realizes: every relationship has its price, friendship included.",
+      "poster": "tmdb:/vSF5sroGdvzdcy7ene9R8TTLC9X.jpg|/c7Y2J5fPvUsj125icXshzCPbxq9.jpg",
+      "tint": "#a4803c",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 119,
+      "rating": "13+",
+      "studio": "Studio 5",
+      "times": [
+        "10:00",
+        "12:25",
+        "14:50",
+        "17:15",
+        "19:40"
+      ]
+    },
+    {
+      "id": "merah-sebelum-fajar",
+      "tmdbId": 1776255,
+      "title": "Merah Sebelum Fajar",
+      "genre": "Drama",
+      "releaseDate": "2027-01-21",
+      "synopsis": "Amidst the volatile dawn of Indonesian independence, five individuals from starkly contrasting socio-political backgrounds must navigate a heavily fractured nation to deliver a critical state document, confronting severe hostility and paranoia from the very revolutionary factions they seek to serve.",
+      "poster": "tmdb:/wIhVJAq9NSWLa5dLHORoYkvq4dj.jpg|/aeUIdBATp09Omnz0OLE2OP07uxE.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 113,
+      "rating": "13+",
+      "studio": "Studio 2",
+      "times": [
+        "10:15",
+        "12:35",
+        "14:55",
+        "17:15",
+        "19:35"
+      ]
+    },
+    {
+      "id": "berbagi-suami-2-0",
+      "tmdbId": 1596174,
+      "title": "Berbagi Suami 2.0",
+      "genre": "Drama",
+      "releaseDate": "2027-01-21",
+      "synopsis": "A Jakarta tycoon falls gravely ill, and his wife of 30 years learns he has been running two other households in secret. Three women and their children are thrown together and forced to reckon with the double life he led.",
+      "poster": "tmdb:/lselm1KtITO9psnj5m5ChPAP6Gb.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "13+",
+      "studio": "Studio 2",
+      "times": [
+        "10:15",
+        "12:30",
+        "14:45",
+        "17:00",
+        "19:15"
+      ]
+    },
+    {
+      "id": "fatima",
+      "tmdbId": 1770195,
+      "title": "Fatima",
+      "genre": "Drama",
+      "releaseDate": "2027-01-21",
+      "synopsis": "Fatima, seorang peruqyah muda yang kehilangan keberanian setelah tragedi kesurupan masal di sekolah, berusaha menjauhi kasus-kasus berbahaya. Namun ketika diminta membantu Raina, seorang gadis yang diduga kerasukan, Fatima justru terseret ke dalam misteri yang lebih gelap. Di tengah gangguan gaib yang semakin mengancam, Fatima menyadari ia harus menghadapi ketakutan dan keraguan yang selama ini ia hindari.",
+      "poster": "tmdb:/5sXVzyoe1YqmezVzwsWpPga3TIQ.jpg|/5aVXMg4fYYHeWzpwMh2sZwti3Ao.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "13+",
+      "studio": "Studio 6",
+      "times": [
+        "10:15",
+        "12:30",
+        "14:45",
+        "17:00",
+        "19:15"
+      ]
+    },
+    {
+      "id": "sebelum-tiga-puluh",
+      "tmdbId": 1667507,
+      "title": "Sebelum Tiga Puluh",
+      "genre": "Drama",
+      "releaseDate": "2027-01-28",
+      "synopsis": "Presents stories of people’s lives before the age of thirty. Dreams, life’s pressures, and the choices that often come our way—we all go through them, a process of struggling, doubting, falling, and then getting back up again.",
+      "poster": "tmdb:/vAvCI1QMtmfWtCtmWDKV1WDcyxp.jpg|/3oeUZjLT5cgdbzCwD9eJe0TyI0U.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "SU",
+      "studio": "Studio 12",
+      "times": [
+        "10:45",
+        "13:00",
+        "15:15",
+        "17:30",
+        "19:45"
+      ]
+    },
+    {
+      "id": "jerat",
+      "tmdbId": 1820343,
+      "title": "Jerat",
+      "genre": "Drama",
+      "releaseDate": "2027-01-28",
+      "synopsis": "Plot under wraps.",
+      "poster": "tmdb:/6QaouUAgXJUymUoxPuCAEnOGWWr.jpg|/xIX1jN92WHypqiJ7WKd2HGIrSf0.jpg",
+      "tint": "#4a5a6a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 110,
+      "rating": "13+",
+      "studio": "Studio 8",
+      "times": [
+        "10:45",
+        "13:00",
+        "15:15",
+        "17:30",
+        "19:45"
+      ]
+    },
+    {
+      "id": "bara-hutan-rahasia",
+      "tmdbId": 1769622,
+      "title": "Bara & Hutan Rahasia",
+      "genre": "Aksi",
+      "releaseDate": "2027-01-28",
+      "synopsis": "Bara is a pampered child with a super-protective mother, while his father is an adventurous soul who works as a motorcycle mechanic. One day, without his mother’s knowledge, Bara’s father signs him up for a camping trip in the forest. While camping, Bara wanders away from the group and meets some new friends. Their adventure soon turns into a tense situation as they encounter a series of unexpected events that put their courage and teamwork to the test.",
+      "poster": "tmdb:/wTdEJmiNrlDfbpFzevPhXdsvfs.jpg|/2ZhVHkuwPqY2Ph8yhqMG616cKqS.jpg",
+      "tint": "#7a3a2a",
+      "tint2": "#0a0a1c",
+      "year": 2027,
+      "duration": 117,
+      "rating": "SU",
+      "studio": "Studio 7",
+      "times": [
+        "10:30",
+        "12:55",
+        "15:20",
+        "17:45",
+        "20:10"
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "id": "kimi-no-na-wa",
+      "tmdbId": 372058,
+      "title": "Kimi no Na wa",
+      "titleLines": [
+        "Kimi no",
+        "Na wa"
+      ],
+      "genre": "Animasi",
+      "year": 2016,
+      "duration": 106,
+      "rating": "13+",
+      "synopsis": "Dua remaja, seorang anak laki-laki dari kota Tokyo dan seorang gadis dari pedesaan Jepang, secara misterius mulai bertukar tubuh, menjalin hubungan yang membuat mereka saling mencari satu sama lain.",
+      "studio": "Studio 1",
+      "times": [
+        "10:00",
+        "12:15",
+        "14:30",
+        "16:45",
+        "19:00",
+        "21:15"
+      ],
+      "art": "sun",
+      "poster": "tmdb:/yLglTwyFOUZt5fNKm0PWL1PK5gm.jpg|/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+      "tint": "#2a6f9a",
+      "focus": "50% 30%",
+      "releaseDate": "2016-12-07",
+      "lastSeen": "2026-12-05"
+    }
+  ]
+}
